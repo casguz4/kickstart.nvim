@@ -660,14 +660,6 @@ require('lazy').setup({
   },
 })
 
-vim.cmd.colorscheme 'catppuccin-nvim'
+vim.cmd.colorscheme 'kings'
 -- Better diff options, on top of the 0.12 default (inline:char, linematch:40, ...)
 vim.opt.diffopt:append { 'hiddenoff', 'algorithm:patience' }
-
--- Conflict marker highlighting
-vim.cmd [[
-  highlight ConflictMarkerBegin guibg=#2f628e
-  highlight ConflictMarkerOurs guibg=#2e5049
-  highlight ConflictMarkerTheirs guibg=#344f69
-  highlight ConflictMarkerEnd guibg=#2f628e
-]]
