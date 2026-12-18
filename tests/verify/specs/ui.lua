@@ -2,8 +2,8 @@ local h = ...
 
 h.test('ui: its plugins are installed and the ones it replaced are removed', function()
   h.expect_plugins {
-    installed = { 'bufferline.nvim', 'catppuccin', 'dashboard-nvim', 'indent-blankline.nvim', 'neo-tree.nvim', 'nui.nvim', 'nvim-web-devicons' },
-    removed = { 'fidget.nvim' },
+    installed = { 'bufferline.nvim', 'dashboard-nvim', 'indent-blankline.nvim', 'kings-ds', 'neo-tree.nvim', 'nui.nvim', 'nvim-web-devicons' },
+    removed = { 'catppuccin', 'fidget.nvim' },
   }
 end)
 

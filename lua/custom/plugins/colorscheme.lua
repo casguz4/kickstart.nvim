@@ -1,10 +1,11 @@
 return {
-  'catppuccin/nvim',
-  name = 'catppuccin',
-  priority = 1000, -- load before eveything else
-  ---@module 'catppuccin'
-  ---@type CatppuccinOptions
+  'casguz4/kings-ds',
+  tag = 'v0.1.0',
+  main = 'kings',
+  priority = 1000, -- load before everything else
+  ---@module 'kings'
+  ---@type kings.Options
   opts = {
-    transparent_background = true,
+    transparent = true,
   },
 }
